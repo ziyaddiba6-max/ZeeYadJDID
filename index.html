@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zee Yaad | السجائر الإلكترونية</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@500&display=swap');
+    * {margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif;}
+    body {
+      overflow-x: hidden;
+      color: #fff;
+      background: #000;
+    }
+
+    /* خلفية ناروتو متحركة */
+    .background {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      z-index: -1;
+      background: url('https://media.tenor.com/Uq0ZpEZqKjoAAAAC/naruto-anime.gif') center/cover no-repeat;
+      filter: brightness(0.4);
+    }
+
+    header {
+      position: fixed;
+      top:0; left:0;
+      width:100%;
+      background: rgba(0,0,0,0.6);
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index:1000;
+      backdrop-filter: blur(5px);
+    }
+
+    header h1 {color:#ff7300; font-size: 26px;}
+    nav a {
+      color:#fff; text-decoration:none;
+      margin: 0 15px;
+      transition: 0.3s;
+    }
+    nav a:hover {color:#ff7300;}
+
+    .hero {
+      height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+    }
+    .hero h2 {
+      font-size:40px;
+      color:#ff7300;
+      animation: glow 2s infinite alternate;
+    }
+    @keyframes glow {
+      from {text-shadow: 0 0 10px #ff7300;}
+      to {text-shadow: 0 0 25px #ff7300;}
+    }
+
+    .products {
+      padding:120px 40px;
+      background: rgba(0,0,0,0.7);
+    }
+    .grid {
+      display:grid;
+      grid-template-columns: repeat(auto-fill,minmax(220px,1fr));
+      gap:25px;
+    }
+    .product {
+      background: rgba(255,255,255,0.1);
+      border-radius:15px;
+      padding:15px;
+      text-align:center;
+      transition:0.3s;
+    }
+    .product:hover {
+      transform:scale(1.05);
+      background: rgba(255,115,0,0.2);
+    }
+    .product img {
+      width:100%; border-radius:10px; height:200px; object-fit:cover;
+    }
+    .product h3 {margin-top:10px;}
+    .product p {color:#ff7300; font-weight:bold;}
+
+    footer {
+      text-align:center;
+      padding:30px;
+      background:rgba(0,0,0,0.6);
+    }
+
+    /* الحركات */
+    html {scroll-behavior: smooth;}
+  </style>
+</head>
+<body>
+
+  <div class="background"></div>
+
+  <header>
+    <h1>Zee Yaad</h1>
+    <nav>
+      <a href="#home">الرئيسية</a>
+      <a href="#products">المنتجات</a>
+      <a href="#about">من نحن</a>
+      <a href="#contact">تواصل معنا</a>
+      <a href="#faq">الأسئلة الشائعة</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>مرحبًا بك في عالم السجائر الإلكترونية</h2>
+    <p>أفضل الأنواع بجودة عالية وتصميمات أنيقة ✨</p>
+  </section>
+
+  <section id="products" class="products">
+    <h2 style="text-align:center; margin-bottom:40px;">منتجاتنا</h2>
+    <div class="grid">
+      <!-- 20 منتج -->
+      <div class="product"><img src="https://i.imgur.com/dN8nKPV.jpeg"><h3>Vape Pro X1</h3><p>890 درهم</p></div>
+      <div class="product"><img src="https://i.imgur.com/TuRyozG.jpeg"><h3>Sky Mist 5000</h3><p>750 درهم</p></div>
+      <div class="product"><img src="https://i.imgur.com/c5cYlUl.jpeg"><h3>Fire Puff Max</h3><p>620 درهم</p></div>
+      <div class="product"><img src="https://i.imgur.com/1zj5UfS.jpeg"><h3>Neon Vape Lite</h3><p>420 درهم</p></div>
+      <div class="product"><img src="https://i.imgur.com/XxM6uG5.jpeg"><h3>Dragon Smoke</h3><p>980 درهم</p></div>
+      <div class="product"><img src="https://i.imgur.com/5Z3VJx8.jpeg"><h3>Naruto Edition</h3><p>1500 درهم</p></div>
+      <div class="product"><img src="https://i.imgur.com/rkR6WxC.jpeg"><h3>Storm Mini</h3><p>510 درهم</p></div>
+      <div class="product"><img src="https://i.imgur.com/WmABe1r.jpeg"><h3>Blue Vapor</h3><p>700 درهم</p></div>
+      <div class="product"><img src="https://i.imgur.com/jk2yA6b.jpeg"><h3>Ultra Cloud</h3><p>1150 درهم</p></div>
+      <div class="product"><img src="https://i.imgur.com/dN8nKPV.jpeg"><h3>Red Fire</h3><p>650 درهم</p></div>
+      <div class="product"><img src="https://i.imgur.com/TuRyozG.jpeg"><h3>Smoke King</h3><p>890 درهم</p></div>
+      <div class="product"><img src="https://i.imgur.com/c5cYlUl.jpeg"><h3>Shadow Mist</h3><p>910 درهم</p></div>
+      <div class="product"><img src="https://i.imgur.com/1zj5UfS.jpeg"><h3>Leaf Power</h3><p>790 درهم</p></div>
+      <div class="product"><img src="https://i.imgur.com/XxM6uG5.jpeg"><h3>Wind Strike</h3><p>660 درهم</p></div>
+      <div class="product"><img src="https://i.imgur.com/5Z3VJx8.jpeg"><h3>Chakra Vape</h3><p>990 درهم</p></div>
+      <div class="product"><img src="https://i.imgur.com/rkR6WxC.jpeg"><h3>Flash Smoke</h3><p>720 درهم</p></div>
+      <div class="product"><img src="https://i.imgur.com/WmABe1r.jpeg"><h3>Galaxy Vapor</h3><p>880 درهم</p></div>
+      <div class="product"><img src="https://i.imgur.com/jk2yA6b.jpeg"><h3>Sensei Edition</h3><p>1320 درهم</p></div>
+      <div class="product"><img src="https://i.imgur.com/dN8nKPV.jpeg"><h3>Leaf Blade</h3><p>570 درهم</p></div>
+      <div class="product"><img src="https://i.imgur.com/TuRyozG.jpeg"><h3>Windy Pro</h3><p>630 درهم</p></div>
+    </div>
+  </section>
+
+  <section id="about" style="padding:120px 40px; background:rgba(0,0,0,0.8);">
+    <h2 style="text-align:center;color:#ff7300;">من نحن</h2>
+    <p style="text-align:center;max-width:700px;margin:20px auto;">
+      نحن في <strong>Zee Yaad</strong> نؤمن أن الجودة هي أساس كل تجربة.  
+      نقدم لك أفضل السجائر الإلكترونية العصرية، بتصاميم أنيقة وأسعار مناسبة لعشاق التميز.
+    </p>
+  </section>
+
+  <section id="contact" style="padding:120px 40px; background:rgba(255,255,255,0.05);">
+    <h2 style="text-align:center;color:#ff7300;">تواصل معنا</h2>
+    <form style="max-width:500px;margin:20px auto;text-align:center;">
+      <input type="text" placeholder="الاسم" required
+        style="width:100%;padding:10px;margin:10px 0;border-radius:8px;border:none;">
+      <input type="email" placeholder="البريد الإلكتروني" required
+        style="width:100%;padding:10px;margin:10px 0;border-radius:8px;border:none;">
+      <textarea placeholder="رسالتك" rows="5"
+        style="width:100%;padding:10px;margin:10px 0;border-radius:8px;border:none;"></textarea>
+      <button type="submit"
+        style="background:#ff7300;color:#fff;padding:10px 25px;border:none;border-radius:8px;cursor:pointer;">
+        إرسال
+      </button>
+    </form>
+  </section>
+
+  <section id="faq" style="padding:120px 40px;background:rgba(0,0,0,0.7);">
+    <h2 style="text-align:center;color:#ff7300;">الأسئلة الشائعة</h2>
+    <div style="max-width:700px;margin:20px auto;">
+      <p><strong>هل السجائر أصلية؟</strong><br>نعم، جميع المنتجات أصلية ومضمونة الجودة.</p><br>
+      <p><strong>هل تتوفر خدمة التوصيل؟</strong><br>نعم، نوصل لجميع مدن المغرب.</p><br>
+      <p><strong>ما هي طرق الدفع؟</strong><br>الدفع عند الاستلام أو عبر التحويل البنكي.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Zee Yaad | جميع الحقوق محفوظة</p>
+  </footer>
+
+  <!-- موسيقى ناروتو -->
+  <audio autoplay loop>
+    <source src="https://files.catbox.moe/p77hlz.mp3" type="audio/mpeg">
+  </audio>
+
+</body>
+</html>
